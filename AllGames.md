@@ -274,7 +274,8 @@
 - 80 Days:
 - AaaaaaAaaaa xxx:
 - Abalon (Summoners Fate):
-- Abra-Cooking-Dabra:  
+- Abra-Cooking-Dabra:
+- Affogato TD:  
 - ~~Age of Empires II~~, Age of Empires III:
 - Age of Mythology (Retold Premium Edition):  
 - Age of Wonders III:
@@ -288,7 +289,8 @@
 - Ashes of the Singularity: Escalation:
 - Assassin's Creed II:
 - Assetto Corsa:
-- Astro Prospector:  
+- Astro Prospector:
+- Axon TD:  
 - Baba is You:
 - Bad Hotel:
 - Bad North:  
@@ -388,7 +390,7 @@
 - Dream Tactics:  
 - Dredge:
 - Duke Nukem 3D 20th Anniversary World Tour:  
-- Dungeon Defenders 1/2:
+- Dungeon Defenders 1/2 & Awakened:
 - Dungeons of Aether:  
 - Dungeon of the ENDLESS:
 - Dungeon Siege, 2, III:
@@ -490,6 +492,7 @@
 - Learning Factory:
 - Legend of Kingdom Rush:  
 - The Legend of Korra:
+- Legion TD2:  
 - LEGO Harry Potter: Years 1-4:
 - Limbo:
 - Linkito:  
@@ -542,7 +545,7 @@
 - Old Man's Journey:  
 - Onde:
 - One Btn Bosses:  
-- Orcs Must Die 1/2:  
+- Orcs Must Die 1/2/3:    
 - Ori and the Blind Forest:
 - Orwell & Ignorance is Strength:
 - The Ourosboros King:  
@@ -646,6 +649,7 @@
 - The Spirit and the Mouse:  
 - The Testament of Sherlock Holmes (see other Sherlock Holmes):
 - Theif: Deadly Shadows (Thief on Epic):
+- Thronefall TD:  
 - Time Gentlemen, Please!:
 - The Tiny Bang Story:
 - Tiny Sticker Tale:
@@ -657,6 +661,7 @@
 - ~~Torchlight~~ & Torchlight2:
 - Torment: Tides of Numenara (see Planescape Torment):
 - Totally Reliable Delivery Service:
+- Tower Escape TD:  
 - TowerFall Ascension:
 - Toy Soldiers:
 - Trash Goblin:  
