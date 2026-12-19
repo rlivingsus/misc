@@ -276,7 +276,8 @@
 - AaaaaaAaaaa xxx:
 - Abalon (Summoners Fate):
 - Abra-Cooking-Dabra:
-- Affogato TD:  
+- Affogato TD:
+- Against the Storm:  
 - ~~Age of Empires II~~, Age of Empires III:
 - Age of Mythology (Retold Premium Edition):  
 - Age of Wonders III:
@@ -512,6 +513,7 @@
 - Max and the Magic Marker:
 - Maze Mice:  
 - Mech Havoc:
+- Megabonk:  
 - Mega Mosaic:  
 - Menace from the Deep:  
 - Men of War:
@@ -677,7 +679,8 @@
 - Viewfinder:
 - Voxelgram:  
 - Wandersong:
-- Warhammer: Vermintide Endtimes, Upgrade & 2 and Collectors Edition Upgrade:  
+- Warhammer: Vermintide Endtimes, Upgrade & 2 and Collectors Edition Upgrade:
+- Warhammer 40000 Dawn of War Anniversary ed:  
 - Warhammer 40000 Gladius - Battlesector, Blood Angels Elite, Relics of War, T'au, Tyranid Elites (ROW):  
 - Warhammer 40000 Inquisitor - Martyr & Prophecy (see GOG):
 - Warhammer 40000: Dakka Squadron - Flyboyz Edition:
