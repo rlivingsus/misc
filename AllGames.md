@@ -431,7 +431,8 @@
 - Ghostbusters: Sanctum of Slime; The Video Game:
 - Gnomes:  
 - Gone Home:
-- Good Pizza:  
+- Good Pizza:
+- Grand Theft Auto IV:  
 - Gratuitous Space Battles:
 - Grim Dawn & Crucible Mode DLC, Ashes of Malmouth Expansion, Forgotten Gods Expansion  
 - Gunpoint:
@@ -514,6 +515,7 @@
 - Max and the Magic Marker:
 - Maze Mice:  
 - Mech Havoc:
+- MechWarrior5:  
 - Megabonk:  
 - Mega Mosaic:  
 - Menace from the Deep:  
@@ -665,6 +667,7 @@
 - ~~Torchlight~~ & Torchlight2:
 - Torment: Tides of Numenara (see Planescape Torment):
 - Totally Reliable Delivery Service:
+- Total War: Warhammer 3:  
 - Tower Escape TD:  
 - TowerFall Ascension:
 - Toy Soldiers:
