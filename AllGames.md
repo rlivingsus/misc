@@ -236,7 +236,7 @@
 - To The Moon:
 - Total Annihilation:Commander Pack:  
 - Townscaper:
-- Tropico4:  
+- ~~Tropico4:~~ check Steam  
 - Two Point Hospital:
 - Ultima Worlds of Adventure 2: Martian Dreams; Ultima 4: Quest of the Avatar; Worlds of Ultima: Savage Empire:
 - Unmechanical Extended:
@@ -573,6 +573,7 @@
 - Polimines 2:  
 - Poly Bridge:
 - Portal:
+- Port Royale 3, 4:  
 - Prince of Persia & The Forgotten Sands:
 - Proverbs:
 - Pupple Pop:  
@@ -580,8 +581,9 @@
 - Puzzle Kingdoms:
 - the Quarry:  
 - Raft (Playing):
-- Ragnarock:  
-- Rain World:
+- Ragnarock:
+- Railway Empire & DLCs:  
+- Rain World:  
 - Rat Pack:
 - Ratshaker:  
 - realMyst:
@@ -676,6 +678,7 @@
 - ~~Trine~~ & 2:
 - Trombone Champ:  
 - TRON 2.0:
+- Tropico 3, 4, 5, 6:  
 - Unmechanical:
 - Unpacking:
 - Uru: Complete Chronicles:
